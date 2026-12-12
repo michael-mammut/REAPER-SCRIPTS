@@ -8,7 +8,7 @@ Eine Custom-Action erstellen:
 
 Anschließen auf `OK` klicken.
 
-In der Configuration von `[Driven By Moss](https://www.mossgrabers.de/Software/Reaper/Reaper.html)`:
+In der Configuration von [Driven By Moss](https://www.mossgrabers.de/Software/Reaper/Reaper.html):
 * Button von X-Touch auswählen und auf `Action` umstellen, ich habe `F1` verwendet.
 * Den Select-Button anklicken und die Custom-Action (`Toggle Master Stereo/Mono with display`) die zuvorerstellt wurde auswählen.
 * Config wieder schließen
